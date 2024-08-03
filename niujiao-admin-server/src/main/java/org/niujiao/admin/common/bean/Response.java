@@ -6,7 +6,7 @@ import org.niujiao.admin.common.constant.ResponseCode;
 import java.io.Serializable;
 
 /**
- * @author shuming
+ * @author niujiao
  * @date 2024/8/3 12:20
  */
 @Data

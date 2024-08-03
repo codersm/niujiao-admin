@@ -5,7 +5,7 @@ import lombok.EqualsAndHashCode;
 import org.niujiao.admin.common.bean.PageRequest;
 
 /**
- * @author shuming
+ * @author niujiao
  * @date 2024/8/3 13:21
  */
 @EqualsAndHashCode(callSuper = true)

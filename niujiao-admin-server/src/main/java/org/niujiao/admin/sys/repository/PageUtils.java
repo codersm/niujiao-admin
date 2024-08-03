@@ -9,7 +9,7 @@ import org.niujiao.admin.sys.domain.User;
 import java.util.Objects;
 
 /**
- * @author shuming
+ * @author niujiao
  * @date 2024/8/3 13:33
  */
 public final class PageUtils {

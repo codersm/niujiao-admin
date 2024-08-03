@@ -8,7 +8,7 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
 /**
- * @author shuming
+ * @author niujiao
  * @date 2024/8/3 14:35
  */
 @Configuration

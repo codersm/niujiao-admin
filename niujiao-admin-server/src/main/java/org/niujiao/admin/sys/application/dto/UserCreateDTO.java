@@ -3,7 +3,7 @@ package org.niujiao.admin.sys.application.dto;
 import lombok.Data;
 
 /**
- * @author shuming
+ * @author niujiao
  * @date 2024/8/3 11:59
  */
 @Data

@@ -3,7 +3,7 @@ package org.niujiao.admin.common.constant;
 import lombok.Getter;
 
 /**
- * @author shuming
+ * @author niujiao
  * @date 2024/8/3 12:22
  */
 @Getter

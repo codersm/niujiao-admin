@@ -11,7 +11,7 @@ import org.niujiao.admin.sys.mapper.UserMapper;
 import org.springframework.stereotype.Service;
 
 /**
- * @author shuming
+ * @author niujiao
  * @date 2024/8/3 13:26
  */
 @Service

@@ -9,7 +9,7 @@ import lombok.EqualsAndHashCode;
 import java.util.Date;
 
 /**
- * @author shuming
+ * @author niujiao
  * @date 2024/7/31 17:16
  */
 @TableName("ops_user")

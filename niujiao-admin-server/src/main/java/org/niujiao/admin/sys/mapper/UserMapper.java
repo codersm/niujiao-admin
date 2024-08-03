@@ -9,7 +9,7 @@ import org.niujiao.admin.sys.application.dto.UserListResultDTO;
 import org.niujiao.admin.sys.domain.User;
 
 /**
- * @author shuming
+ * @author niujiao
  * @date 2024/8/2 21:24
  */
 @Mapper

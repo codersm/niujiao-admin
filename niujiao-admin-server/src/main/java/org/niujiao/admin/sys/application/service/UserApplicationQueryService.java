@@ -5,7 +5,7 @@ import org.niujiao.admin.sys.application.dto.UserListQuery;
 import org.niujiao.admin.sys.application.dto.UserListResultDTO;
 
 /**
- * @author shuming
+ * @author niujiao
  * @date 2024/8/3 13:26
  */
 public interface UserApplicationQueryService {

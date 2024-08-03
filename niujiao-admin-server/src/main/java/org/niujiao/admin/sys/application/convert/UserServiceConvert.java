@@ -6,7 +6,7 @@ import org.niujiao.admin.sys.application.dto.UserCreateDTO;
 import org.niujiao.admin.sys.domain.User;
 
 /**
- * @author shuming
+ * @author niujiao
  * @date 2024/8/3 12:04
  */
 @Mapper(componentModel = "spring")

@@ -1,7 +1,7 @@
 package org.niujiao.admin.common.constant;
 
 /**
- * @author shuming
+ * @author niujiao
  * @date 2024/8/3 12:35
  */
 public final class NumberPool {
