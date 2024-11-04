@@ -1,10 +1,10 @@
-package org.niujao.admin.system.api;
+package org.niujiao.admin.system.api;
 
-import org.niujao.admin.system.application.dto.UserCreateCommand;
-import org.niujao.admin.system.application.dto.UserListQuery;
-import org.niujao.admin.system.application.dto.UserListDTO;
-import org.niujao.admin.system.application.service.UserApplicationQueryService;
-import org.niujao.admin.system.application.service.UserApplicationService;
+import org.niujiao.admin.system.application.dto.UserCreateCommand;
+import org.niujiao.admin.system.application.dto.UserListQuery;
+import org.niujiao.admin.system.application.dto.UserListDTO;
+import org.niujiao.admin.system.application.service.UserApplicationQueryService;
+import org.niujiao.admin.system.application.service.UserApplicationService;
 import lombok.RequiredArgsConstructor;
 import org.niujiao.common.bean.PageResult;
 import org.niujiao.common.bean.Response;

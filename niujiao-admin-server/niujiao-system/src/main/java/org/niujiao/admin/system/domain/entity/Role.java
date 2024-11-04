@@ -1,4 +1,4 @@
-package org.niujao.admin.system.domain.entity;
+package org.niujiao.admin.system.domain.entity;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

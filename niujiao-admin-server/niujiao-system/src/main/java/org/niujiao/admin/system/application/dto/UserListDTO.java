@@ -1,4 +1,4 @@
-package org.niujao.admin.system.application.dto;
+package org.niujiao.admin.system.application.dto;
 
 import lombok.Data;
 

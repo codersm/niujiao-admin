@@ -1,4 +1,4 @@
-package org.niujao.admin.system.domain.entity;
+package org.niujiao.admin.system.domain.entity;
 
 import com.baomidou.mybatisplus.annotation.IdType;
 import com.baomidou.mybatisplus.annotation.TableId;

@@ -1,8 +1,8 @@
-package org.niujao.admin.system.application.service;
+package org.niujiao.admin.system.application.service;
 
 
-import org.niujao.admin.system.application.dto.UserListQuery;
-import org.niujao.admin.system.application.dto.UserListDTO;
+import org.niujiao.admin.system.application.dto.UserListQuery;
+import org.niujiao.admin.system.application.dto.UserListDTO;
 import org.niujiao.common.bean.PageResult;
 
 /**

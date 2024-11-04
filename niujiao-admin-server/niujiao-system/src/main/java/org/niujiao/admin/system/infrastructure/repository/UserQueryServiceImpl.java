@@ -1,12 +1,12 @@
-package org.niujao.admin.system.infrastructure.repository;
+package org.niujiao.admin.system.infrastructure.repository;
 
-import org.niujao.admin.system.application.dto.UserListDTO;
-import org.niujao.admin.system.application.dto.UserListQuery;
-import org.niujao.admin.system.application.service.UserApplicationQueryService;
+import org.niujiao.admin.system.application.dto.UserListDTO;
+import org.niujiao.admin.system.application.dto.UserListQuery;
+import org.niujiao.admin.system.application.service.UserApplicationQueryService;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
-import org.niujao.admin.system.domain.entity.User;
-import org.niujao.admin.system.infrastructure.mapper.UserMapper;
-import org.niujao.admin.system.infrastructure.utils.PageUtils;
+import org.niujiao.admin.system.domain.entity.User;
+import org.niujiao.admin.system.infrastructure.mapper.UserMapper;
+import org.niujiao.admin.system.infrastructure.utils.PageUtils;
 import org.springframework.stereotype.Service;
 import org.niujiao.common.bean.PageResult;
 

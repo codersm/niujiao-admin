@@ -1,9 +1,9 @@
-package org.niujao.admin.system.application.service;
+package org.niujiao.admin.system.application.service;
 
-import org.niujao.admin.system.application.convert.UserServiceConvert;
-import org.niujao.admin.system.application.dto.UserCreateCommand;
-import org.niujao.admin.system.domain.entity.User;
-import org.niujao.admin.system.infrastructure.mapper.UserMapper;
+import org.niujiao.admin.system.application.convert.UserServiceConvert;
+import org.niujiao.admin.system.application.dto.UserCreateCommand;
+import org.niujiao.admin.system.domain.entity.User;
+import org.niujiao.admin.system.infrastructure.mapper.UserMapper;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

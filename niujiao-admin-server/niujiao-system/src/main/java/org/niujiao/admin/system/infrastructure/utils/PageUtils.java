@@ -1,4 +1,4 @@
-package org.niujao.admin.system.infrastructure.utils;
+package org.niujiao.admin.system.infrastructure.utils;
 
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
 import org.niujiao.common.bean.PageResult;

@@ -1,4 +1,4 @@
-package org.niujao.admin.system.api;
+package org.niujiao.admin.system.api;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.RestController;

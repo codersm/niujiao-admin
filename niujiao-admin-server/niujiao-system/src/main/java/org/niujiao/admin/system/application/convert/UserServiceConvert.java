@@ -1,7 +1,7 @@
-package org.niujao.admin.system.application.convert;
+package org.niujiao.admin.system.application.convert;
 
-import org.niujao.admin.system.application.dto.UserCreateCommand;
-import org.niujao.admin.system.domain.entity.User;
+import org.niujiao.admin.system.application.dto.UserCreateCommand;
+import org.niujiao.admin.system.domain.entity.User;
 import org.mapstruct.Mapper;
 
 /**

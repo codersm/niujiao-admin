@@ -1,8 +1,8 @@
 package org.niujiao.admin.starter;
 
-import org.niujao.admin.system.application.dto.UserListDTO;
-import org.niujao.admin.system.application.dto.UserListQuery;
-import org.niujao.admin.system.application.service.UserApplicationQueryService;
+import org.niujiao.admin.system.application.dto.UserListDTO;
+import org.niujiao.admin.system.application.dto.UserListQuery;
+import org.niujiao.admin.system.application.service.UserApplicationQueryService;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 import org.niujiao.common.bean.PageResult;

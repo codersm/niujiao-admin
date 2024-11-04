@@ -1,10 +1,10 @@
-package org.niujao.admin.system.infrastructure.mapper;
+package org.niujiao.admin.system.infrastructure.mapper;
 
-import org.niujao.admin.system.application.dto.UserListDTO;
-import org.niujao.admin.system.application.dto.UserListQuery;
+import org.niujiao.admin.system.application.dto.UserListDTO;
+import org.niujiao.admin.system.application.dto.UserListQuery;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
-import org.niujao.admin.system.domain.entity.User;
+import org.niujiao.admin.system.domain.entity.User;
 import org.apache.ibatis.annotations.Mapper;
 import org.apache.ibatis.annotations.Param;
 
