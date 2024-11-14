@@ -1,6 +1,7 @@
 package org.niujiao.admin.system.application.convert;
 
 import org.niujiao.admin.system.application.dto.UserCreateCommand;
+import org.niujiao.admin.system.application.dto.UserDTO;
 import org.niujiao.admin.system.domain.entity.User;
 import org.mapstruct.Mapper;
 
@@ -17,4 +18,6 @@ public interface UserServiceConvert {
 	 * @return
 	 */
 	User convert(UserCreateCommand userCreateCommand);
+
+	UserDTO assembleUserDTO(User user);
 }

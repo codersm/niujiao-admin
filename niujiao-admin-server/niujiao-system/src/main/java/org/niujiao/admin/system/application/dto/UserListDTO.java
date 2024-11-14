@@ -2,6 +2,7 @@ package org.niujiao.admin.system.application.dto;
 
 import lombok.Data;
 
+import java.io.Serializable;
 import java.time.LocalDateTime;
 
 /**
@@ -9,7 +10,7 @@ import java.time.LocalDateTime;
  * @date 2024/8/3 13:23
  */
 @Data
-public class UserListDTO {
+public class UserListDTO implements Serializable {
 
 	private String userName;
 

@@ -6,6 +6,7 @@ import org.niujiao.admin.system.application.service.UserApplicationQueryService;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 import org.niujiao.common.bean.PageResult;
+import org.niujiao.common.enums.UserStatus;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 
@@ -25,5 +26,4 @@ public class UserApplicationServiceTest {
 		PageResult<UserListDTO> list = userApplicationQueryService.list(query);
 		Assertions.assertTrue(list.getTotal() > 0);
 	}
-
 }
