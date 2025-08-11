@@ -5,7 +5,6 @@ import com.niujiao.security.iam.application.command.handler.UserCommandHandler;
 import com.niujiao.security.iam.application.query.*;
 import com.niujiao.security.iam.application.query.handler.UserQueryHandler;
 import com.niujiao.security.iam.application.dto.UserDTO;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.http.ResponseEntity;
@@ -27,7 +26,7 @@ public class UserController {
     private final UserCommandHandler commandHandler;
     private final UserQueryHandler queryHandler;
     
-    @Autowired
+    
     public UserController(UserCommandHandler commandHandler, UserQueryHandler queryHandler) {
         this.commandHandler = commandHandler;
         this.queryHandler = queryHandler;

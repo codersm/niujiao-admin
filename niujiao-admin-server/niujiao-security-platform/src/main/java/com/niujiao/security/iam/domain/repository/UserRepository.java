@@ -15,4 +15,14 @@ public interface UserRepository {
     Page<User> findAll(Pageable pageable);
     Page<User> findByEnabledTrue(Pageable pageable);
     Page<User> findByRoleId(Long roleId, Pageable pageable);
+    
+    // 添加邮箱和手机号查找方法
+    Optional<User> findByEmail(String email);
+    Optional<User> findByPhone(String phone);
+    boolean existsByEmail(String email);
+    boolean existsByPhone(String phone);
+    
+    // 添加排除特定用户ID的唯一性检查方法
+    boolean existsByEmailAndIdNot(String email, Long userId);
+    boolean existsByPhoneAndIdNot(String phone, Long userId);
 }

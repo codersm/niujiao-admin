@@ -7,7 +7,6 @@ import com.niujiao.security.authorization.application.query.handler.PermissionQu
 import com.niujiao.security.authorization.web.dto.PermissionCodeResponse;
 import com.niujiao.security.authorization.web.dto.PermissionTreeResponse;
 import com.niujiao.security.authorization.web.dto.UserPermissionResponse;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 

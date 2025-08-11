@@ -4,7 +4,6 @@ import com.niujiao.security.iam.application.query.*;
 import com.niujiao.security.iam.application.dto.UserDTO;
 import com.niujiao.security.iam.application.dto.UserRoleDTO;
 import com.niujiao.security.iam.application.query.repository.UserQueryRepository;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.stereotype.Component;
@@ -25,7 +24,6 @@ public class UserQueryHandler {
     
     private final UserQueryRepository userQueryRepository;
     
-    @Autowired
     public UserQueryHandler(UserQueryRepository userQueryRepository) {
         this.userQueryRepository = userQueryRepository;
     }

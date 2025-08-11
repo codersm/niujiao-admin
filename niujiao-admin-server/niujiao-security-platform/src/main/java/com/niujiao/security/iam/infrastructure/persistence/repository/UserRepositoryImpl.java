@@ -29,6 +29,11 @@ public interface UserRepositoryImpl extends UserRepository, JpaRepository<User, 
     Optional<User> findByEmail(String email);
     
     /**
+     * 根据手机号查找用户
+     */
+    Optional<User> findByPhone(String phone);
+    
+    /**
      * 检查用户名是否存在
      */
     boolean existsByUsername(String username);
@@ -37,6 +42,21 @@ public interface UserRepositoryImpl extends UserRepository, JpaRepository<User, 
      * 检查邮箱是否存在
      */
     boolean existsByEmail(String email);
+    
+    /**
+     * 检查手机号是否存在
+     */
+    boolean existsByPhone(String phone);
+    
+    /**
+     * 检查邮箱是否存在（排除指定用户ID）
+     */
+    boolean existsByEmailAndIdNot(String email, Long userId);
+    
+    /**
+     * 检查手机号是否存在（排除指定用户ID）
+     */
+    boolean existsByPhoneAndIdNot(String phone, Long userId);
     
     /**
      * 分页查询启用的用户

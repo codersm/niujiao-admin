@@ -73,42 +73,9 @@ public class User {
     
     /**
      * 账户启用状态
-     * true: 账户启用，可以正常使用
-     * false: 账户禁用，无法登录和使用系统
      */
     @Column(name = "enabled")
     private Boolean enabled = true;
-    
-    /**
-     * 账户是否未过期
-     * true: 账户未过期，可以正常使用
-     * false: 账户已过期，需要续期
-     */
-    @Column(name = "account_non_expired")
-    private Boolean accountNonExpired = true;
-    
-    /**
-     * 凭证是否未过期
-     * true: 密码未过期
-     * false: 密码已过期，需要修改密码
-     */
-    @Column(name = "credentials_non_expired")
-    private Boolean credentialsNonExpired = true;
-    
-    /**
-     * 账户是否未锁定
-     * true: 账户未锁定
-     * false: 账户已锁定（如多次登录失败）
-     */
-    @Column(name = "account_non_locked")
-    private Boolean accountNonLocked = true;
-    
-    /**
-     * 最后登录时间
-     * 记录用户最近一次成功登录的时间
-     */
-    @Column(name = "last_login_time")
-    private LocalDateTime lastLoginTime;
     
     /**
      * 创建时间
@@ -144,9 +111,6 @@ public class User {
         this.phone = phone;
         this.password = password;
         this.enabled = true;
-        this.accountNonExpired = true;
-        this.credentialsNonExpired = true;
-        this.accountNonLocked = true;
     }
     
     // Getters and Setters
@@ -214,38 +178,6 @@ public class User {
         this.enabled = enabled;
     }
     
-    public Boolean getAccountNonExpired() {
-        return accountNonExpired;
-    }
-    
-    public void setAccountNonExpired(Boolean accountNonExpired) {
-        this.accountNonExpired = accountNonExpired;
-    }
-    
-    public Boolean getCredentialsNonExpired() {
-        return credentialsNonExpired;
-    }
-    
-    public void setCredentialsNonExpired(Boolean credentialsNonExpired) {
-        this.credentialsNonExpired = credentialsNonExpired;
-    }
-    
-    public Boolean getAccountNonLocked() {
-        return accountNonLocked;
-    }
-    
-    public void setAccountNonLocked(Boolean accountNonLocked) {
-        this.accountNonLocked = accountNonLocked;
-    }
-    
-    public LocalDateTime getLastLoginTime() {
-        return lastLoginTime;
-    }
-    
-    public void setLastLoginTime(LocalDateTime lastLoginTime) {
-        this.lastLoginTime = lastLoginTime;
-    }
-    
     public LocalDateTime getCreateTime() {
         return createTime;
     }
@@ -286,12 +218,19 @@ public class User {
     
     /**
      * 移除用户角色
-     * 取消用户的角色分配
+     * 从用户的角色集合中移除指定角色
+     */
+    public void removeRole(Long roleId) {
+        Objects.requireNonNull(roleId, "角色ID不能为空");
+        this.userRoles.removeIf(userRole -> Objects.equals(userRole.getRoleId(), roleId));
+    }
+    
+    /**
+     * 移除用户角色（通过UserRole对象）
      */
     public void removeRole(UserRole userRole) {
         Objects.requireNonNull(userRole, "用户角色不能为空");
         this.userRoles.remove(userRole);
-        userRole.setUser(null); // 清除双向关联
     }
     
     /**
@@ -313,36 +252,6 @@ public class User {
      */
     public void disable() {
         this.enabled = false;
-    }
-    
-    /**
-     * 检查账户是否未过期
-     */
-    public boolean isAccountNonExpired() {
-        return accountNonExpired != null && accountNonExpired;
-    }
-    
-    /**
-     * 检查凭证是否未过期
-     */
-    public boolean isCredentialsNonExpired() {
-        return credentialsNonExpired != null && credentialsNonExpired;
-    }
-    
-    /**
-     * 检查账户是否未锁定
-     */
-    public boolean isAccountNonLocked() {
-        return accountNonLocked != null && accountNonLocked;
-    }
-    
-    /**
-     * 检查用户账户是否完全可用
-     * 综合检查所有状态：启用、未过期、未锁定、凭证未过期
-     */
-    public boolean isAccountValid() {
-        return isEnabled() && isAccountNonExpired() && 
-               isCredentialsNonExpired() && isAccountNonLocked();
     }
     
     /**
@@ -383,41 +292,63 @@ public class User {
     }
     
     /**
-     * 更新最后登录时间
-     * 在用户成功登录时调用
-     */
-    public void updateLastLoginTime() {
-        this.lastLoginTime = LocalDateTime.now();
-    }
-    
-    /**
      * 修改密码
      * 业务方法，用于安全地修改用户密码
      */
     public void changePassword(String newPassword) {
         Objects.requireNonNull(newPassword, "新密码不能为空");
-        // 这里可以添加密码复杂度验证逻辑
         this.password = newPassword;
         this.updateTime = LocalDateTime.now();
     }
     
     /**
-     * 锁定账户
-     * 通常在检测到异常登录行为时调用
+     * 更新用户基本信息
+     * 业务方法，用于更新用户的基本资料信息
      */
-    public void lockAccount() {
-        this.accountNonLocked = false;
+    public void updateBasicInfo(String realName, String email, String phone, String avatar) {
+        // 验证邮箱格式（如果提供）
+        if (email != null && !email.trim().isEmpty()) {
+            if (!isValidEmail(email)) {
+                throw new IllegalArgumentException("邮箱格式不正确: " + email);
+            }
+        }
+        
+        // 验证手机号格式（如果提供）
+        if (phone != null && !phone.trim().isEmpty()) {
+            if (!isValidPhone(phone)) {
+                throw new IllegalArgumentException("手机号格式不正确: " + phone);
+            }
+        }
+        
+        this.realName = realName;
+        this.email = email;
+        this.phone = phone;
+        this.avatar = avatar;
         this.updateTime = LocalDateTime.now();
     }
     
     /**
-     * 解锁账户
+     * 验证邮箱格式
      */
-    public void unlockAccount() {
-        this.accountNonLocked = true;
-        this.updateTime = LocalDateTime.now();
+    private boolean isValidEmail(String email) {
+        if (email == null || email.trim().isEmpty()) {
+            return false;
+        }
+        // 简单的邮箱格式验证
+        return email.matches("^[A-Za-z0-9+_.-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$");
     }
     
+    /**
+     * 验证手机号格式
+     */
+    private boolean isValidPhone(String phone) {
+        if (phone == null || phone.trim().isEmpty()) {
+            return false;
+        }
+        // 简单的手机号格式验证（11位数字）
+        return phone.matches("^1[3-9]\\d{9}$");
+    }
+
     /**
      * 验证用户数据的有效性
      */
