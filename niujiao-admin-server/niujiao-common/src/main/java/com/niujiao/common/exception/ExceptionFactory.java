@@ -1,4 +1,4 @@
-package org.niujiao.common.exception;
+package com.niujiao.common.exception;
 
 /**
  * @ Description   :  异常工厂实现

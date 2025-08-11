@@ -1,4 +1,4 @@
-package org.niujiao.common.bean;
+package com.niujiao.common.bean;
 
 import lombok.Getter;
 import org.springframework.context.ApplicationEvent;

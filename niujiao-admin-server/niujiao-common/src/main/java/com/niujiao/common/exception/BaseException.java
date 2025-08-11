@@ -1,4 +1,4 @@
-package org.niujiao.common.exception;
+package com.niujiao.common.exception;
 
 /**
  * Base Exception is the parent of all exceptions

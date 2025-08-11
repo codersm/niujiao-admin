@@ -1,7 +1,7 @@
-package org.niujiao.common.bean;
+package com.niujiao.common.bean;
 
+import com.niujiao.common.constant.ResponseCode;
 import lombok.Data;
-import org.niujiao.common.constant.ResponseCode;
 
 import java.io.Serializable;
 

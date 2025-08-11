@@ -1,4 +1,4 @@
-package com.niujiao.common.ddd.annotations;
+package com.niujiao.common.ddd.annotation;
 
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;

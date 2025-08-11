@@ -1,4 +1,4 @@
-package org.niujiao.admin.config;
+package org.niujiao.admin.starter.config;
 
 
 import com.fasterxml.jackson.core.JsonParser;

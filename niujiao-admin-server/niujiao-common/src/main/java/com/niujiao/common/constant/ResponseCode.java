@@ -1,4 +1,4 @@
-package org.niujiao.common.constant;
+package com.niujiao.common.constant;
 
 import lombok.Getter;
 

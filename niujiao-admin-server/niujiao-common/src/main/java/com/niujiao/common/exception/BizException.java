@@ -1,4 +1,4 @@
-package org.niujiao.common.exception;
+package com.niujiao.common.exception;
 
 /**
  * BizException is known Exception, no need retry

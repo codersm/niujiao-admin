@@ -1,4 +1,4 @@
-package org.niujiao.common.exception;
+package com.niujiao.common.exception;
 
 import java.util.Collection;
 import java.util.Map;

@@ -1,4 +1,4 @@
-package org.niujiao.common.utils;
+package com.niujiao.common.utils;
 
 import cn.hutool.core.collection.CollUtil;
 import cn.hutool.core.map.MapUtil;

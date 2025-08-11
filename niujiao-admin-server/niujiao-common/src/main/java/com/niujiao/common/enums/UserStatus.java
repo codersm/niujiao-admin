@@ -1,4 +1,4 @@
-package org.niujiao.common.enums;
+package com.niujiao.common.enums;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
